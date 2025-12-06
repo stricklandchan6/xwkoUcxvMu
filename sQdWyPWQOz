@@ -1,0 +1,13 @@
+import random
+
+colors = ['red', 'blue', 'green', 'yellow', 'orange']
+shapes = ['circle', 'square', 'triangle', 'star']
+
+def random_shape_color():
+    shape = random.choice(shapes)
+    color = random.choice(colors)
+    return shape, color
+
+for _ in range(10):
+    shape, color = random_shape_color()
+    print(f'A {color} {shape} is chosen.')
